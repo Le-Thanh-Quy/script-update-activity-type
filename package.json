@@ -1,0 +1,19 @@
+{
+  "name": "update-type-things-to-do",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node update-activity-type.js",
+    "start:headed": "node update-activity-type.js --headed",
+    "start:slow": "node update-activity-type.js --headed --slow",
+    "test:5": "node update-activity-type.js --headed --limit 5"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^6.2.1",
+    "playwright": "^1.59.1"
+  }
+}

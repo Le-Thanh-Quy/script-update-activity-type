@@ -1,0 +1,18 @@
+=== Activity Type Update Log ===
+Started: 2026-04-15T15:22:48.128Z
+
+[2026-04-15T15:23:23.206Z] Row 0 | SUCCESS | "Hoi An Handicraft Tours" | https://tastevietnam-admin.dev.keystacklabs.com/manage-places/69d90775f92392b86b2a7491 | 
+[2026-04-15T15:23:49.723Z] Row 1 | SUCCESS | "Tra Que Minty Garden" | https://tastevietnam-admin.dev.keystacklabs.com/manage-places/69d90778f92392b86b2a75ef | 
+
+
+════════════════════════════════════
+  SUMMARY
+════════════════════════════════════
+  Total processed: 2
+  ✓ Success:       2
+  ✗ Failed:        0
+  ? Not Found:     0
+════════════════════════════════════
+  Results saved to: /Users/tt/Desktop/update-type-things-to-do/result.csv
+  Full log:         /Users/tt/Desktop/update-type-things-to-do/result.log
+════════════════════════════════════
